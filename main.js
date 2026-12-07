@@ -12,21 +12,16 @@
     });
   }
 
-  /* rolling scroll-progress ball */
-  var ball = document.querySelector(".roll__ball");
+  /* scroll progress */
   var fill = document.querySelector(".roll__fill");
-  function roll() {
+  function progress() {
     var max = document.documentElement.scrollHeight - window.innerHeight;
-    var p = max > 0 ? window.scrollY / max : 0;
-    var travel = window.innerWidth - 24;
-    var x = p * travel;
-    ball.style.transform = "translateX(" + x + "px) rotate(" + (x * 360 / 75) + "deg)";
-    fill.style.width = x + 12 + "px";
+    fill.style.width = (max > 0 ? window.scrollY / max * 100 : 0) + "%";
   }
-  if (ball && fill) {
-    window.addEventListener("scroll", roll, { passive: true });
-    window.addEventListener("resize", roll);
-    roll();
+  if (fill) {
+    window.addEventListener("scroll", progress, { passive: true });
+    window.addEventListener("resize", progress);
+    progress();
   }
 
   /* scroll reveal */
@@ -70,16 +65,6 @@
     setTimeout(function () { location.href = a.href; }, 230);
   });
   window.addEventListener("pageshow", function () { document.body.classList.remove("is-leaving"); });
-
-  /* hero ball bounce */
-  var hb = document.querySelector(".hero__ball");
-  if (hb) {
-    var hits = 0, counter = document.getElementById("rally");
-    hb.addEventListener("click", function () {
-      hb.classList.remove("bounce"); void hb.offsetWidth; hb.classList.add("bounce");
-      hits++; if (counter) counter.textContent = hits === 1 ? "Nice hit. Rally: 1" : "Rally: " + hits;
-    });
-  }
 
   /* project filter */
   var chips = document.querySelectorAll(".chip[data-filter]");

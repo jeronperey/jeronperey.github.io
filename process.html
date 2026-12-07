@@ -7,29 +7,26 @@
 <meta name="description" content="How Jeron Perey designs: needfinding, the Double Diamond, visual design principles and link design, with interactive examples.">
 <meta property="og:title" content="Process | Jeron Perey">
 <meta property="og:description" content="How Jeron Perey designs: needfinding, the Double Diamond, visual design principles and link design, with interactive examples.">
-<meta name="theme-color" content="#14452f">
+<meta name="theme-color" content="#0b0c10">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
-<div class="roll" aria-hidden="true"><div class="roll__fill"></div><img class="roll__ball" src="assets/ball.svg" alt=""></div>
+<div class="roll" aria-hidden="true"><div class="roll__fill"></div></div>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Jeron Perey, go to home page"><img src="assets/ball.svg" alt="">Jeron Perey</a>
+    <a class="brand" href="index.html" aria-label="Jeron Perey, go to home page"><img src="assets/favicon.svg" alt="">Jeron Perey</a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="work.html">Work</a></li><li><a href="process.html" aria-current="page">Process</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
   </div>
 </header>
 <main id="main">
-<div class="band page-head"><svg class="court-lines" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-<rect x="150" y="60" width="900" height="580"/><line x1="150" y1="130" x2="1050" y2="130"/><line x1="150" y1="570" x2="1050" y2="570"/>
-<line x1="600" y1="60" x2="600" y2="640"/><line x1="320" y1="130" x2="320" y2="570"/><line x1="880" y1="130" x2="880" y2="570"/>
-<line x1="320" y1="350" x2="880" y2="350"/></svg>
+<div class="band page-head"><div class="backdrop" aria-hidden="true"></div>
   <div class="wrap" style="position:relative">
     <span class="eyebrow">Process</span>
     <h1 class="reveal">Find the right problem, then design for it.</h1>
@@ -72,11 +69,11 @@
     <button class="switch" aria-pressed="false" data-target="spacing"><span class="switch__track" aria-hidden="true"></span><span class="switch__label">Show the fault</span></button>
     <p class="verdict" id="spacing-verdict" data-good="Labels hug their fields and groups are clearly separate." data-bad="Labels drift away from fields, so it is unclear which belongs to which." aria-live="polite">Labels hug their fields and groups are clearly separate.</p>
   </div>
-  <form class="mock spacing" id="spacing" onsubmit="return false" aria-label="Example court booking form">
-    <h4 class="m-title">Book a court</h4>
+  <form class="mock spacing" id="spacing" onsubmit="return false" aria-label="Example room booking form">
+    <h4 class="m-title">Book a room</h4>
     <div class="m-group"><label for="spacing-n">Name</label><input id="spacing-n" placeholder="Your name"></div>
     <div class="m-group"><label for="spacing-d">Date</label><input id="spacing-d" placeholder="Pick a date"></div>
-    <div class="m-actions"><button class="m-btn" type="button">Reserve court</button><button class="m-btn alt" type="button">Cancel</button></div>
+    <div class="m-actions"><button class="m-btn" type="button">Reserve room</button><button class="m-btn alt" type="button">Cancel</button></div>
   </form>
 </div>
     <div class="principle reveal">
@@ -86,11 +83,11 @@
     <button class="switch" aria-pressed="false" data-target="alignment"><span class="switch__track" aria-hidden="true"></span><span class="switch__label">Show the fault</span></button>
     <p class="verdict" id="alignment-verdict" data-good="One left edge guides the eye from title to button." data-bad="Random alignment makes the form look accidental and slower to scan." aria-live="polite">One left edge guides the eye from title to button.</p>
   </div>
-  <form class="mock alignment" id="alignment" onsubmit="return false" aria-label="Example court booking form">
-    <h4 class="m-title">Book a court</h4>
+  <form class="mock alignment" id="alignment" onsubmit="return false" aria-label="Example room booking form">
+    <h4 class="m-title">Book a room</h4>
     <div class="m-group"><label for="alignment-n">Name</label><input id="alignment-n" placeholder="Your name"></div>
     <div class="m-group"><label for="alignment-d">Date</label><input id="alignment-d" placeholder="Pick a date"></div>
-    <div class="m-actions"><button class="m-btn" type="button">Reserve court</button><button class="m-btn alt" type="button">Cancel</button></div>
+    <div class="m-actions"><button class="m-btn" type="button">Reserve room</button><button class="m-btn alt" type="button">Cancel</button></div>
   </form>
 </div>
     <div class="principle reveal">
@@ -100,11 +97,11 @@
     <button class="switch" aria-pressed="false" data-target="contrast"><span class="switch__track" aria-hidden="true"></span><span class="switch__label">Show the fault</span></button>
     <p class="verdict" id="contrast-verdict" data-good="Text is readable and the primary action stands out." data-bad="Pale text and a washed-out button hide the one thing the user came to do." aria-live="polite">Text is readable and the primary action stands out.</p>
   </div>
-  <form class="mock contrast" id="contrast" onsubmit="return false" aria-label="Example court booking form">
-    <h4 class="m-title">Book a court</h4>
+  <form class="mock contrast" id="contrast" onsubmit="return false" aria-label="Example room booking form">
+    <h4 class="m-title">Book a room</h4>
     <div class="m-group"><label for="contrast-n">Name</label><input id="contrast-n" placeholder="Your name"></div>
     <div class="m-group"><label for="contrast-d">Date</label><input id="contrast-d" placeholder="Pick a date"></div>
-    <div class="m-actions"><button class="m-btn" type="button">Reserve court</button><button class="m-btn alt" type="button">Cancel</button></div>
+    <div class="m-actions"><button class="m-btn" type="button">Reserve room</button><button class="m-btn alt" type="button">Cancel</button></div>
   </form>
 </div>
     <div class="principle reveal">
@@ -114,11 +111,11 @@
     <button class="switch" aria-pressed="false" data-target="repetition"><span class="switch__track" aria-hidden="true"></span><span class="switch__label">Show the fault</span></button>
     <p class="verdict" id="repetition-verdict" data-good="One consistent look, so each element is easy to learn." data-bad="Mixed fonts, borders and buttons make every element feel like a new thing to learn." aria-live="polite">One consistent look, so each element is easy to learn.</p>
   </div>
-  <form class="mock repetition" id="repetition" onsubmit="return false" aria-label="Example court booking form">
-    <h4 class="m-title">Book a court</h4>
+  <form class="mock repetition" id="repetition" onsubmit="return false" aria-label="Example room booking form">
+    <h4 class="m-title">Book a room</h4>
     <div class="m-group"><label for="repetition-n">Name</label><input id="repetition-n" placeholder="Your name"></div>
     <div class="m-group"><label for="repetition-d">Date</label><input id="repetition-d" placeholder="Pick a date"></div>
-    <div class="m-actions"><button class="m-btn" type="button">Reserve court</button><button class="m-btn alt" type="button">Cancel</button></div>
+    <div class="m-actions"><button class="m-btn" type="button">Reserve room</button><button class="m-btn alt" type="button">Cancel</button></div>
   </form>
 </div>
   </div>
@@ -144,9 +141,9 @@
 </main>
 <footer>
   <div class="wrap">
-    <div><strong style="color:var(--chalk);font-family:var(--serif);font-size:1.25rem">Jeron Perey</strong><br>UI/UX and software engineering · Cal Poly SLO, class of 2026</div>
+    <div><strong style="color:var(--text);font-family:var(--serif);font-weight:400;font-size:1.75rem">Jeron Perey</strong><br>UI/UX and software engineering · Cal Poly SLO, class of 2026</div>
     <nav aria-label="Footer"><ul><li><a href="index.html">Home</a></li><li><a href="work.html">Work</a></li><li><a href="process.html">Process</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://github.com/jeronperey" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/jeronperey" target="_blank" rel="noopener">LinkedIn</a></li></ul></nav>
-    <small>Built with plain HTML, CSS and a little JavaScript. Tennis theme inspired by my DATA 3302 ATP visualizations.</small>
+    <small>Built with plain HTML, CSS and a little JavaScript.</small>
   </div>
 </footer>
 <script src="main.js"></script>
