@@ -102,7 +102,7 @@ section { padding: var(--s6) 0; }
 .col-4 { grid-column: span 4; } .col-6 { grid-column: span 6; } .col-8 { grid-column: span 8; } .col-12 { grid-column: span 12; }
 
 /* scoreboard */
-.score { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
+.score { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
 .score > div { padding: var(--s3); border-right: 1px solid var(--line); }
 .score > div:last-child { border-right: 0; }
 .score strong { display: block; font: 700 clamp(2rem, 4vw, 3rem)/1 var(--sans); color: var(--accent); margin-bottom: var(--s1); }
@@ -247,9 +247,9 @@ footer small { display: block; width: 100%; color: var(--muted); }
   .hero { min-height: 0; padding: var(--s6) 0; }
   .stack { height: 260px; }
   .col-4, .col-6, .col-8 { grid-column: span 12; }
-  .score { grid-template-columns: repeat(2, 1fr); }
-  .score > div:nth-child(2) { border-right: 0; }
-  .score > div:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .score { grid-template-columns: 1fr; }
+  .score > div { border-right: 0; border-bottom: 1px solid var(--line); }
+  .score > div:last-child { border-bottom: 0; }
   .card--wide { flex-direction: column; }
   .card--wide .card__media { flex: none; aspect-ratio: 16 / 10; }
   .principle { grid-template-columns: 1fr; gap: var(--s3); }
