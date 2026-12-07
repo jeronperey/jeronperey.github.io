@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Process | Jeron Perey</title>
+<meta name="description" content="How Jeron Perey designs: needfinding, the Double Diamond, visual design principles and link design, with interactive examples.">
+<meta property="og:title" content="Process | Jeron Perey">
+<meta property="og:description" content="How Jeron Perey designs: needfinding, the Double Diamond, visual design principles and link design, with interactive examples.">
+<meta name="theme-color" content="#14452f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="roll" aria-hidden="true"><div class="roll__fill"></div><img class="roll__ball" src="assets/ball.svg" alt=""></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Jeron Perey, go to home page"><img src="assets/ball.svg" alt="">Jeron Perey</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="work.html">Work</a></li><li><a href="process.html" aria-current="page">Process</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+<div class="band page-head"><svg class="court-lines" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+<rect x="150" y="60" width="900" height="580"/><line x1="150" y1="130" x2="1050" y2="130"/><line x1="150" y1="570" x2="1050" y2="570"/>
+<line x1="600" y1="60" x2="600" y2="640"/><line x1="320" y1="130" x2="320" y2="570"/><line x1="880" y1="130" x2="880" y2="570"/>
+<line x1="320" y1="350" x2="880" y2="350"/></svg>
+  <div class="wrap" style="position:relative">
+    <span class="eyebrow">Process</span>
+    <h1 class="reveal">Find the right problem, then design for it.</h1>
+    <p class="lede reveal" style="--d:.1s">The methods from my user-centered design course, and where you can see each one working on this very site.</p>
+  </div>
+</div>
+<section id="double-diamond">
+  <div class="wrap">
+    <div class="section-title"><div><span class="eyebrow">Method</span><h2 class="reveal">The Double Diamond</h2></div></div>
+    <p class="reveal">Design problems are ill-structured, so I alternate between widening and narrowing: first for the problem, then for the solution. Select a phase.</p>
+    <div class="dd reveal"><svg viewBox="0 0 640 170" role="tablist" aria-label="Double Diamond design process. Select a phase to read about it.">
+<g class="phase" data-phase="discover" role="tab" tabindex="0" aria-selected="true" aria-label="Discover"><polygon points="4,85 155,6 155,164"/><text x="68" y="92" text-anchor="middle">Discover</text></g>
+<g class="phase" data-phase="define" role="tab" tabindex="0" aria-selected="false" aria-label="Define"><polygon points="155,6 306,85 155,164"/><text x="205" y="92" text-anchor="middle">Define</text></g>
+<g class="phase" data-phase="develop" role="tab" tabindex="0" aria-selected="false" aria-label="Develop"><polygon points="334,85 485,6 485,164"/><text x="398" y="92" text-anchor="middle">Develop</text></g>
+<g class="phase" data-phase="deliver" role="tab" tabindex="0" aria-selected="false" aria-label="Deliver"><polygon points="485,6 636,85 485,164"/><text x="535" y="92" text-anchor="middle">Deliver</text></g>
+</svg></div>
+    <div class="panel dd-panel" id="dd-panel" aria-live="polite"><h3>Discover</h3><p>Go wide on the problem. Talk to people and watch them work before assuming what is wrong.</p><p class="where">In my work: semi-structured interviews and contextual observation with three participants for CSC 4184 needfinding.</p></div>
+  </div>
+</section>
+
+<section class="paper" id="needfinding">
+  <div class="wrap">
+    <span class="eyebrow">Needfinding habits</span><h2 class="reveal">How I talk to people</h2>
+    <div class="mini-grid">
+      <div class="panel reveal"><h3>Semi-structured</h3><p>Prepared open questions keep every interview on topic, and follow-up probes catch what I did not expect.</p></div>
+      <div class="panel reveal" style="--d:.1s"><h3>Listen 80%</h3><p>The participant talks most of the time. I ask for the last time they did something, not what they might do.</p></div>
+      <div class="panel reveal" style="--d:.2s"><h3>Think out loud</h3><p>In usability tests I ask people to narrate and tell them mistakes are fine, because I am testing the design, not them.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="visual-principles">
+  <div class="wrap">
+    <span class="eyebrow">Visual design</span><h2 class="reveal">Four principles, with the fault one tap away</h2>
+    <p class="reveal">Each form below is the same layout. Switch on the fault to see what happens when a principle is broken.</p>
+    <div class="principle reveal">
+  <div>
+    <span class="eyebrow">Principle 1</span><h3>Spacing</h3>
+    <p>Keep related things close and unrelated things apart. Labels sit right above their fields, and groups get room to breathe.</p>
+    <button class="switch" aria-pressed="false" data-target="spacing"><span class="switch__track" aria-hidden="true"></span><span class="switch__label">Show the fault</span></button>
+    <p class="verdict" id="spacing-verdict" data-good="Labels hug their fields and groups are clearly separate." data-bad="Labels drift away from fields, so it is unclear which belongs to which." aria-live="polite">Labels hug their fields and groups are clearly separate.</p>
+  </div>
+  <form class="mock spacing" id="spacing" onsubmit="return false" aria-label="Example court booking form">
+    <h4 class="m-title">Book a court</h4>
+    <div class="m-group"><label for="spacing-n">Name</label><input id="spacing-n" placeholder="Your name"></div>
+    <div class="m-group"><label for="spacing-d">Date</label><input id="spacing-d" placeholder="Pick a date"></div>
+    <div class="m-actions"><button class="m-btn" type="button">Reserve court</button><button class="m-btn alt" type="button">Cancel</button></div>
+  </form>
+</div>
+    <div class="principle reveal">
+  <div>
+    <span class="eyebrow">Principle 2</span><h3>Alignment</h3>
+    <p>Give elements a shared edge so the eye glides down the page. Everything here lines up on one left edge.</p>
+    <button class="switch" aria-pressed="false" data-target="alignment"><span class="switch__track" aria-hidden="true"></span><span class="switch__label">Show the fault</span></button>
+    <p class="verdict" id="alignment-verdict" data-good="One left edge guides the eye from title to button." data-bad="Random alignment makes the form look accidental and slower to scan." aria-live="polite">One left edge guides the eye from title to button.</p>
+  </div>
+  <form class="mock alignment" id="alignment" onsubmit="return false" aria-label="Example court booking form">
+    <h4 class="m-title">Book a court</h4>
+    <div class="m-group"><label for="alignment-n">Name</label><input id="alignment-n" placeholder="Your name"></div>
+    <div class="m-group"><label for="alignment-d">Date</label><input id="alignment-d" placeholder="Pick a date"></div>
+    <div class="m-actions"><button class="m-btn" type="button">Reserve court</button><button class="m-btn alt" type="button">Cancel</button></div>
+  </form>
+</div>
+    <div class="principle reveal">
+  <div>
+    <span class="eyebrow">Principle 3</span><h3>Contrast</h3>
+    <p>Make important things stand out and keep text readable. Dark text on a light surface, and one clear primary button.</p>
+    <button class="switch" aria-pressed="false" data-target="contrast"><span class="switch__track" aria-hidden="true"></span><span class="switch__label">Show the fault</span></button>
+    <p class="verdict" id="contrast-verdict" data-good="Text is readable and the primary action stands out." data-bad="Pale text and a washed-out button hide the one thing the user came to do." aria-live="polite">Text is readable and the primary action stands out.</p>
+  </div>
+  <form class="mock contrast" id="contrast" onsubmit="return false" aria-label="Example court booking form">
+    <h4 class="m-title">Book a court</h4>
+    <div class="m-group"><label for="contrast-n">Name</label><input id="contrast-n" placeholder="Your name"></div>
+    <div class="m-group"><label for="contrast-d">Date</label><input id="contrast-d" placeholder="Pick a date"></div>
+    <div class="m-actions"><button class="m-btn" type="button">Reserve court</button><button class="m-btn alt" type="button">Cancel</button></div>
+  </form>
+</div>
+    <div class="principle reveal">
+  <div>
+    <span class="eyebrow">Principle 4</span><h3>Repetition</h3>
+    <p>Similar things should look similar. One type system, one corner radius and one button style on every page.</p>
+    <button class="switch" aria-pressed="false" data-target="repetition"><span class="switch__track" aria-hidden="true"></span><span class="switch__label">Show the fault</span></button>
+    <p class="verdict" id="repetition-verdict" data-good="One consistent look, so each element is easy to learn." data-bad="Mixed fonts, borders and buttons make every element feel like a new thing to learn." aria-live="polite">One consistent look, so each element is easy to learn.</p>
+  </div>
+  <form class="mock repetition" id="repetition" onsubmit="return false" aria-label="Example court booking form">
+    <h4 class="m-title">Book a court</h4>
+    <div class="m-group"><label for="repetition-n">Name</label><input id="repetition-n" placeholder="Your name"></div>
+    <div class="m-group"><label for="repetition-d">Date</label><input id="repetition-d" placeholder="Pick a date"></div>
+    <div class="m-actions"><button class="m-btn" type="button">Reserve court</button><button class="m-btn alt" type="button">Cancel</button></div>
+  </form>
+</div>
+  </div>
+</section>
+
+<section class="paper" id="links">
+  <div class="wrap">
+    <span class="eyebrow">Interaction design</span><h2 class="reveal">Links that tell the truth</h2>
+    <p class="reveal">Every link and button on this site is meant to be <strong>specific, sincere, substantial and succinct</strong>. I also check each page for information scent and interaction cost.</p>
+    <div class="fours">
+      <div class="panel reveal"><h3>Specific</h3><p>"Open the live explorer" says what happens. "Click here" does not.</p></div>
+      <div class="panel reveal" style="--d:.08s"><h3>Sincere</h3><p>Labels match the destination. If a project has no public link, I say so.</p></div>
+      <div class="panel reveal" style="--d:.16s"><h3>Substantial</h3><p>Each link makes sense on its own, without the sentence around it.</p></div>
+      <div class="panel reveal" style="--d:.24s"><h3>Succinct</h3><p>Short, direct wording with no extra words.</p></div>
+    </div>
+    <div class="grid" style="margin-top:var(--s4)">
+      <div class="panel col-6 reveal"><h3>Information scent</h3><p>Navigation labels are plain words (Work, Process, About, Contact) so you can predict what is behind them. The current page is always highlighted.</p></div>
+      <div class="panel col-6 reveal" style="--d:.1s"><h3>Interaction cost</h3><p>Every page is one click from every other page, and the logo always returns home. More clicks are fine when each one is clearly worth it.</p></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div><strong style="color:var(--chalk);font-family:var(--serif);font-size:1.25rem">Jeron Perey</strong><br>UI/UX and software engineering · Cal Poly SLO, class of 2026</div>
+    <nav aria-label="Footer"><ul><li><a href="index.html">Home</a></li><li><a href="work.html">Work</a></li><li><a href="process.html">Process</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://github.com/jeronperey" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/jeronperey" target="_blank" rel="noopener">LinkedIn</a></li></ul></nav>
+    <small>Built with plain HTML, CSS and a little JavaScript. Tennis theme inspired by my DATA 3302 ATP visualizations.</small>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>

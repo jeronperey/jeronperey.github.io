@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jeron Perey | UI/UX and Software Engineering Portfolio</title>
+<meta name="description" content="Portfolio of Jeron Perey, a Cal Poly computer science student building user-centered interfaces in React, TypeScript and D3.">
+<meta property="og:title" content="Jeron Perey | UI/UX and Software Engineering Portfolio">
+<meta property="og:description" content="Portfolio of Jeron Perey, a Cal Poly computer science student building user-centered interfaces in React, TypeScript and D3.">
+<meta name="theme-color" content="#14452f">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="roll" aria-hidden="true"><div class="roll__fill"></div><img class="roll__ball" src="assets/ball.svg" alt=""></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Jeron Perey, go to home page"><img src="assets/ball.svg" alt="">Jeron Perey</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="index.html" aria-current="page">Home</a></li><li><a href="work.html">Work</a></li><li><a href="process.html">Process</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+  </div>
+</header>
+<main id="main">
+
+<div class="band hero"><svg class="court-lines" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+<rect x="150" y="60" width="900" height="580"/><line x1="150" y1="130" x2="1050" y2="130"/><line x1="150" y1="570" x2="1050" y2="570"/>
+<line x1="600" y1="60" x2="600" y2="640"/><line x1="320" y1="130" x2="320" y2="570"/><line x1="880" y1="130" x2="880" y2="570"/>
+<line x1="320" y1="350" x2="880" y2="350"/></svg>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow reveal">Jeron Perey · UI/UX design and software engineering</span>
+      <h1 class="reveal" style="--d:.1s">I design and build interfaces people can <em>find their way around.</em></h1>
+      <p class="lede reveal" style="--d:.2s">Cal Poly computer science senior (December 2026) who starts with needfinding, prototypes in Figma, and ships in React and TypeScript.</p>
+      <div class="row reveal" style="--d:.3s">
+        <a class="btn btn--primary" href="work.html">View my work <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn--ghost" href="process.html">Read my design process</a>
+      </div>
+    </div>
+    <div>
+      <button class="hero__ball" type="button" aria-label="Bounce the tennis ball"><img src="assets/ball.svg" alt="A tennis ball"></button>
+      <div class="hero__shadow" aria-hidden="true"></div>
+      <p class="hint" id="rally" aria-live="polite">Tap the ball to hit it.</p>
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <div class="score reveal" role="group" aria-label="Highlights by the numbers">
+      <div><strong>~10</strong><span>engineers led on the AIEIC research project</span></div>
+      <div><strong>3 to 4</strong><span>design iterations of the instructor UI, driven by faculty feedback</span></div>
+      <div><strong data-count="3" data-suffix="">3</strong><span>people interviewed and observed in my needfinding studies</span></div>
+      <div><strong data-count="246" data-suffix="">246</strong><span>ATP players in my interactive tennis explorer</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="paper">
+  <div class="wrap">
+    <div class="section-title"><div><span class="eyebrow">Selected work</span><h2 class="reveal">Three projects to start with</h2></div><a class="btn btn--line" href="work.html">See all projects <span class="arrow" aria-hidden="true">→</span></a></div>
+    <div class="grid">
+      <article class="card col-4 reveal">
+        <div class="card__media card__media--phone"><img src="assets/slocial.jpg" alt="Slocial app screen showing a dark map of San Luis Obispo with event pins, filter chips and a bottom tab bar" loading="lazy"></div>
+        <div class="card__body"><ul class="tags"><li class="kind">UI/UX</li><li>Figma</li><li>React</li></ul><h3>Slocial</h3><p>A high-fidelity prototype for finding events around you, built from a paper prototype.</p>
+        <div class="card__links"><a href="work.html#slocial">Read the Slocial summary</a></div></div>
+      </article>
+      <article class="card col-4 reveal" style="--d:.1s">
+        <div class="card__media"><img src="assets/explorer.jpg" alt="Interactive scatterplot of ATP players comparing ace rate to match win rate, with filters above" loading="lazy"></div>
+        <div class="card__body"><ul class="tags"><li class="kind">Data viz</li><li>D3</li><li>SVG</li></ul><h3>Tennis Aces Explorer</h3><p>Which players win by serving big, and which win without it? Filter, brush and explore.</p>
+        <div class="card__links"><a href="https://jeronperey.github.io/tennis-aces-explorer/explorer/" target="_blank" rel="noopener">Open the live explorer</a></div></div>
+      </article>
+      <article class="card col-4 reveal" style="--d:.2s">
+        <div class="card__media"><img src="assets/interntrakr.jpg" alt="InternTrackr home page with a headline about tracking internship applications and a preview of the applications list" loading="lazy"></div>
+        <div class="card__body"><ul class="tags"><li class="kind">Full stack</li><li>React</li><li>TypeScript</li></ul><h3>InternTrackr</h3><p>Track internship applications, deadlines and resume match scores in one place.</p>
+        <div class="card__links"><a href="https://interntrakr.com" target="_blank" rel="noopener">Visit InternTrackr</a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap grid">
+    <div class="col-6 reveal reveal--left">
+      <span class="eyebrow">Where I am now</span>
+      <h2>Research-minded, product-minded, and shipping.</h2>
+    </div>
+    <div class="col-6 reveal" style="--d:.1s">
+      <p>I lead the instructor interface for a seven-agent AI course-design system at Cal Poly, and I am a software engineering intern at CrowdStrike, where I build the query layer behind a cloud security platform.</p>
+      <p>The same habit runs through both: find out what people actually need, then make the interface say so clearly.</p>
+      <div class="row"><a class="btn btn--dark" href="about.html">About me <span class="arrow" aria-hidden="true">→</span></a><a class="btn btn--line" href="contact.html">Contact me</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div><strong style="color:var(--chalk);font-family:var(--serif);font-size:1.25rem">Jeron Perey</strong><br>UI/UX and software engineering · Cal Poly SLO, class of 2026</div>
+    <nav aria-label="Footer"><ul><li><a href="index.html">Home</a></li><li><a href="work.html">Work</a></li><li><a href="process.html">Process</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://github.com/jeronperey" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/jeronperey" target="_blank" rel="noopener">LinkedIn</a></li></ul></nav>
+    <small>Built with plain HTML, CSS and a little JavaScript. Tennis theme inspired by my DATA 3302 ATP visualizations.</small>
+  </div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
