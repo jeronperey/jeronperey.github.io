@@ -124,6 +124,7 @@ section { padding: var(--s6) 0; }
 .tags li { font-size: .78rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: transparent; color: var(--muted); border: 1px solid var(--line); }
 .tags li.kind { background: rgba(139,145,255,.16); border-color: transparent; color: var(--accent-hi); }
 .card--wide { grid-column: span 12; flex-direction: row; }
+.card__media.card__media--art img { width: 140px; height: 140px; object-fit: contain; }
 .card--wide .card__media { aspect-ratio: auto; flex: 0 0 42%; }
 
 /* filter chips */

@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Work | Jeron Perey</title>
-<meta name="description" content="Projects by Jeron Perey: Slocial, the AIEIC instructor interface, tennis data visualizations, InternTrackr and more.">
+<meta name="description" content="Projects by Jeron Perey: a cloud security query gateway, IssueIQ, colquery, AIEIC, InternTrackr and more.">
 <meta property="og:title" content="Work | Jeron Perey">
-<meta property="og:description" content="Projects by Jeron Perey: Slocial, the AIEIC instructor interface, tennis data visualizations, InternTrackr and more.">
+<meta property="og:description" content="Projects by Jeron Perey: a cloud security query gateway, IssueIQ, colquery, AIEIC, InternTrackr and more.">
 <meta name="theme-color" content="#0b0c10">
 <link rel="icon" href="assets/jp-mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -22,7 +22,7 @@
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="Jeron Perey, go to home page"><img src="assets/jp-mark.svg" alt="">Jeron Perey</a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="work.html" aria-current="page">Work</a></li><li><a href="process.html">Process</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="work.html" aria-current="page">Work</a></li><li><a href="process.html">Design</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
   </div>
 </header>
 <main id="main">
@@ -30,37 +30,37 @@
   <div class="wrap" style="position:relative">
     <span class="eyebrow">Work</span>
     <h1 class="reveal">Projects, with the question behind each one.</h1>
-    <p class="lede reveal" style="--d:.1s">Design studies, interfaces I built, and a few systems projects. Filter by type, then open the live site or the source.</p>
+    <p class="lede reveal" style="--d:.1s">Systems and data work first, then full stack, design and visualization. Filter by type, then open the live site or the source.</p>
   </div>
 </div>
 <section>
   <div class="wrap">
     <div class="chips" role="group" aria-label="Filter projects by type">
       <button class="chip" data-filter="all" aria-pressed="true">All projects</button>
-      <button class="chip" data-filter="ui" aria-pressed="false">UI/UX design</button>
-      <button class="chip" data-filter="data" aria-pressed="false">Data visualization</button>
-      <button class="chip" data-filter="fullstack" aria-pressed="false">Full stack</button>
-      <button class="chip" data-filter="research" aria-pressed="false">Research</button>
       <button class="chip" data-filter="systems" aria-pressed="false">Systems</button>
+      <button class="chip" data-filter="ai" aria-pressed="false">AI</button>
+      <button class="chip" data-filter="fullstack" aria-pressed="false">Full stack</button>
+      <button class="chip" data-filter="data" aria-pressed="false">Data visualization</button>
+      <button class="chip" data-filter="ui" aria-pressed="false">UI/UX design</button>
     </div>
-    <p class="count" id="count" aria-live="polite">Showing 8 projects</p>
-    <div class="grid"><article class="card col-6 reveal " data-kind="ui" id="slocial">
-  <div class="card__media card__media--phone"><img src="assets/slocial.jpg" alt="Slocial app screen showing a dark map of San Luis Obispo with event pins, filter chips and a bottom tab bar" loading="lazy"></div>
-  <div class="card__body"><ul class="tags"><li class="kind">UI/UX</li><li>Figma</li><li>React</li><li>Tailwind</li></ul>
-  <h3>Slocial: Events Around You</h3><p><strong>Problem:</strong> finding casual events nearby takes too many apps and too much searching.</p><p><strong>What I did:</strong> moved the design from a Figma paper prototype to a high-fidelity React prototype with a shared UI kit page (buttons, inputs, chips, tags, toasts, header) so every screen stays consistent. Data is mocked.</p>
-  <div class="card__links"><a href="https://github.com/jeronperey/slocial" target="_blank" rel="noopener">View Slocial on GitHub</a></div></div></article><article class="card col-6 reveal " data-kind="ui fullstack research" id="aieic">
-  <div class="card__media" style="padding:var(--s4)"><svg viewBox="0 0 320 200" role="img" aria-label="Sketch of a three-column lab dashboard labeled pre-lab, during lab and post-lab" style="width:100%;height:100%"><rect x="6" y="6" width="308" height="188" rx="12" fill="#161922"/><g fill="#8b91ff"><rect x="22" y="22" width="90" height="16" rx="8"/></g><g fill="#0b0c10" stroke="#8b91ff" stroke-width="2"><rect x="22" y="56" width="86" height="120" rx="10"/><rect x="117" y="56" width="86" height="120" rx="10"/><rect x="212" y="56" width="86" height="120" rx="10"/></g><g fill="#edeef3"><rect x="32" y="68" width="50" height="10" rx="5"/><rect x="127" y="68" width="50" height="10" rx="5"/><rect x="222" y="68" width="50" height="10" rx="5"/></g><g fill="#3a3f52"><rect x="32" y="92" width="66" height="8" rx="4"/><rect x="32" y="108" width="54" height="8" rx="4"/><rect x="127" y="92" width="66" height="8" rx="4"/><rect x="127" y="108" width="54" height="8" rx="4"/><rect x="222" y="92" width="66" height="8" rx="4"/><rect x="222" y="108" width="54" height="8" rx="4"/></g></svg></div>
-  <div class="card__body"><ul class="tags"><li class="kind">UI/UX</li><li>React</li><li>TypeScript</li><li>Figma</li></ul>
-  <h3>AIEIC Instructor Interface</h3><p><strong>Problem:</strong> faculty need to design courses and assessments with AI agents without learning the agents.</p><p><strong>What I did:</strong> built the React and TypeScript instructor interface through three to four design iterations from faculty feedback, after a Figma dashboard with a pre-lab, during-lab and post-lab structure. Presented as a poster at the April 2026 showcase.</p>
-  <div class="card__links"><a href="https://github.com/jeronperey/Dashboard-for-AIEIC" target="_blank" rel="noopener">View the dashboard on GitHub</a></div></div></article><article class="card col-6 reveal " data-kind="data" id="explorer">
-  <div class="card__media"><img src="assets/explorer.jpg" alt="Interactive scatterplot of ATP players comparing ace rate to match win rate, with filters above" loading="lazy"></div>
-  <div class="card__body"><ul class="tags"><li class="kind">Data viz</li><li>D3</li><li>SVG</li><li>JavaScript</li></ul>
-  <h3>Tennis Aces Explorer</h3><p><strong>Question:</strong> which ATP players win by serving big, and which win without it?</p><p><strong>What I did:</strong> an interactive explorer of 246 players (2015 to 2024) with a measure toggle, court filter, brushing with a group summary, a player profile, and shareable views through the address bar.</p>
-  <div class="card__links"><a href="https://jeronperey.github.io/tennis-aces-explorer/explorer/" target="_blank" rel="noopener">Open the live explorer</a><a href="https://github.com/jeronperey/tennis-aces-explorer" target="_blank" rel="noopener">View source on GitHub</a></div></div></article><article class="card col-6 reveal " data-kind="data" id="ethics">
+    <p class="count" id="count" aria-live="polite">Showing 10 projects</p>
+    <div class="grid"><article class="card col-6 reveal card--wide" data-kind="systems" id="gateway">
+  <div class="card__media card__media--art"><img src="assets/art/gateway.svg" alt="Diagram of one gateway routing requests to three servers" width="96" height="96" loading="lazy"></div>
+  <div class="card__body"><ul class="tags"><li class="kind">Systems</li><li>Go</li><li>Apache Pinot</li><li>Redis</li></ul>
+  <h3>Cloud Security Query Gateway, CrowdStrike</h3><p><strong>Problem:</strong> many services and customers needed one safe, fast way to query cloud security data.</p><p><strong>What I did:</strong> delivered a Go query gateway in front of Apache Pinot with auth, rate limiting, caching and cost estimation, now in production in U.S. and EU regions. P99 latency dropped 74%. I also built an asynchronous bulk export path with Go, Spark, Iceberg and S3.</p>
+  <div class="card__links"><span>Internal code, happy to walk through it</span></div></div></article><article class="card col-6 reveal " data-kind="systems" id="issueiq">
   
-  <div class="card__body"><ul class="tags"><li class="kind">Data viz</li><li>D3</li><li>Ethics</li></ul>
-  <h3>Ethical vs. Deceptive Charts</h3><p><strong>Question:</strong> do aces win matches, and how easily can the same data be made to lie?</p><p><strong>What I did:</strong> built two charts of the same ATP data, one honest and one deliberately misleading, and wrote about how a viewer can spot each trick.</p>
-  <div class="card__links"><a href="https://github.com/jeronperey/tennis-ethical-vs-deceptive" target="_blank" rel="noopener">View the charts on GitHub</a></div></div></article><article class="card col-6 reveal " data-kind="fullstack ui" id="interntrakr">
+  <div class="card__body"><ul class="tags"><li class="kind">Systems</li><li>Go</li><li>Kafka</li></ul>
+  <h3>IssueIQ</h3><p><strong>Question:</strong> can an event pipeline ingest support data without losing or duplicating a single event?</p><p><strong>What I did:</strong> built a Go, Kafka and OpenSearch pipeline that handled 33K events per second on one machine, with zero loss and zero duplicates across 30 fault-injection runs.</p>
+  <div class="card__links"><a href="https://github.com/jeronperey/IssueIQ" target="_blank" rel="noopener">View IssueIQ on GitHub</a></div></div></article><article class="card col-6 reveal " data-kind="systems" id="colquery">
+  
+  <div class="card__body"><ul class="tags"><li class="kind">Systems</li><li>C++17</li><li>Query engine</li></ul>
+  <h3>colquery</h3><p><strong>Question:</strong> how much faster is a query that reads only what it needs?</p><p><strong>What I did:</strong> built a small columnar query engine with AI assistance. Vectorized execution ran 6 to 27 times faster than my own row-at-a-time baseline (100M synthetic rows, one thread), and zone maps skipped 90 to 99% of blocks on selective queries.</p>
+  <div class="card__links"><a href="https://github.com/jeronperey/colquery" target="_blank" rel="noopener">View colquery on GitHub</a></div></div></article><article class="card col-6 reveal " data-kind="ai fullstack ui" id="aieic">
+  <div class="card__media" style="padding:var(--s4)"><svg viewBox="0 0 320 200" role="img" aria-label="Sketch of a three-column lab dashboard labeled pre-lab, during lab and post-lab" style="width:100%;height:100%"><rect x="6" y="6" width="308" height="188" rx="12" fill="#161922"/><g fill="#8b91ff"><rect x="22" y="22" width="90" height="16" rx="8"/></g><g fill="#0b0c10" stroke="#8b91ff" stroke-width="2"><rect x="22" y="56" width="86" height="120" rx="10"/><rect x="117" y="56" width="86" height="120" rx="10"/><rect x="212" y="56" width="86" height="120" rx="10"/></g><g fill="#edeef3"><rect x="32" y="68" width="50" height="10" rx="5"/><rect x="127" y="68" width="50" height="10" rx="5"/><rect x="222" y="68" width="50" height="10" rx="5"/></g><g fill="#3a3f52"><rect x="32" y="92" width="66" height="8" rx="4"/><rect x="32" y="108" width="54" height="8" rx="4"/><rect x="127" y="92" width="66" height="8" rx="4"/><rect x="127" y="108" width="54" height="8" rx="4"/><rect x="222" y="92" width="66" height="8" rx="4"/><rect x="222" y="108" width="54" height="8" rx="4"/></g></svg></div>
+  <div class="card__body"><ul class="tags"><li class="kind">AI</li><li>Python</li><li>FastAPI</li><li>LangGraph</li><li>React</li></ul>
+  <h3>AIEIC Course Design System</h3><p><strong>Problem:</strong> faculty need to design courses and assessments with AI agents without learning the agents.</p><p><strong>What I did:</strong> lead about ten engineers; built the agent orchestration, backend routes and a generation pipeline that drafts, self-reviews and waits for human approval. The React instructor interface went through 3 to 4 iterations from faculty feedback.</p>
+  <div class="card__links"><a href="https://github.com/jeronperey/Dashboard-for-AIEIC" target="_blank" rel="noopener">View the dashboard on GitHub</a></div></div></article><article class="card col-6 reveal " data-kind="fullstack ui" id="interntrakr">
   <div class="card__media"><img src="assets/interntrakr.jpg" alt="InternTrackr home page with a headline about tracking internship applications and a preview of the applications list" loading="lazy"></div>
   <div class="card__body"><ul class="tags"><li class="kind">Full stack</li><li>React</li><li>TypeScript</li><li>Java</li><li>AWS</li></ul>
   <h3>InternTrackr</h3><p><strong>Problem:</strong> internship applications, deadlines and resume tweaks scatter across tabs and spreadsheets.</p><p><strong>What I did:</strong> designed and built it end to end: a React frontend styled with plain CSS design tokens, an Express API, a Java scoring service for resume match tips, and nightly deadline emails.</p>
@@ -68,29 +68,31 @@
   
   <div class="card__body"><ul class="tags"><li class="kind">Full stack</li><li>Next.js</li><li>Nonprofit</li></ul>
   <h3>Habitat for Humanity SLO Donations</h3><p><strong>Problem:</strong> paper intake slowed down donation pickups and receipts.</p><p><strong>What I did:</strong> for Cal Poly Hack4Impact, built mobile and tablet friendly donation and digital receipt workflows with role-based access, validated records, and cloud storage.</p>
-  <div class="card__links"><span>Client project for a nonprofit</span></div></div></article><article class="card col-6 reveal " data-kind="ui research" id="needfinding">
+  <div class="card__links"><span>Client project for a nonprofit</span></div></div></article><article class="card col-6 reveal " data-kind="ui" id="slocial">
+  <div class="card__media card__media--phone"><img src="assets/slocial.jpg" alt="Slocial app screen showing a dark map of San Luis Obispo with event pins, filter chips and a bottom tab bar" loading="lazy"></div>
+  <div class="card__body"><ul class="tags"><li class="kind">UI/UX</li><li>Figma</li><li>React</li><li>Tailwind</li></ul>
+  <h3>Slocial: Events Around You</h3><p><strong>Problem:</strong> finding casual events nearby takes too many apps and too much searching.</p><p><strong>What I did:</strong> moved the design from a Figma paper prototype to a high-fidelity React prototype with a shared UI kit page (buttons, inputs, chips, tags, toasts, header) so every screen stays consistent. Data is mocked.</p>
+  <div class="card__links"><a href="https://github.com/jeronperey/slocial" target="_blank" rel="noopener">View Slocial on GitHub</a></div></div></article><article class="card col-6 reveal " data-kind="data" id="explorer">
+  <div class="card__media"><img src="assets/explorer.jpg" alt="Interactive scatterplot of ATP players comparing ace rate to match win rate, with filters above" loading="lazy"></div>
+  <div class="card__body"><ul class="tags"><li class="kind">Data viz</li><li>D3</li><li>SVG</li><li>JavaScript</li></ul>
+  <h3>Tennis Aces Explorer</h3><p><strong>Question:</strong> which ATP players win by serving big, and which win without it?</p><p><strong>What I did:</strong> an interactive explorer of 246 players (2015 to 2024) with a measure toggle, court filter, brushing with a group summary, a player profile, and shareable views through the address bar.</p>
+  <div class="card__links"><a href="https://jeronperey.github.io/tennis-aces-explorer/explorer/" target="_blank" rel="noopener">Open the live explorer</a><a href="https://github.com/jeronperey/tennis-aces-explorer" target="_blank" rel="noopener">View source on GitHub</a></div></div></article><article class="card col-6 reveal " data-kind="data" id="ethics">
+  
+  <div class="card__body"><ul class="tags"><li class="kind">Data viz</li><li>D3</li><li>Ethics</li></ul>
+  <h3>Ethical vs. Deceptive Charts</h3><p><strong>Question:</strong> do aces win matches, and how easily can the same data be made to lie?</p><p><strong>What I did:</strong> built two charts of the same ATP data, one honest and one deliberately misleading, and wrote about how a viewer can spot each trick.</p>
+  <div class="card__links"><a href="https://github.com/jeronperey/tennis-ethical-vs-deceptive" target="_blank" rel="noopener">View the charts on GitHub</a></div></div></article><article class="card col-6 reveal " data-kind="ui research" id="needfinding">
   
   <div class="card__body"><ul class="tags"><li class="kind">Research</li><li>Needfinding</li><li>CSC 4184</li></ul>
   <h3>Needfinding Studies</h3><p><strong>Question:</strong> what do people actually do and struggle with, as opposed to what they say?</p><p><strong>What I did:</strong> ran semi-structured interviews and contextual observation sessions with three participants, then wrote up observations and patterns.</p>
-  <div class="card__links"><a href="process.html#double-diamond">See how this fits my process</a></div></div></article><article class="card col-6 reveal " data-kind="systems" id="issueiq">
-  
-  <div class="card__body"><ul class="tags"><li class="kind">Systems</li><li>Go</li><li>Kafka</li></ul>
-  <h3>IssueIQ</h3><p><strong>Question:</strong> can an event pipeline ingest support data without losing or duplicating a single event?</p><p><strong>What I did:</strong> built a Go, Kafka and OpenSearch pipeline that handled 33K events per second on one machine, with zero loss and zero duplicates across 30 fault-injection runs.</p>
-  <div class="card__links"><a href="https://github.com/jeronperey/IssueIQ" target="_blank" rel="noopener">View IssueIQ on GitHub</a></div></div></article></div>
-  </div>
-</section>
-<section class="paper">
-  <div class="wrap grid">
-    <div class="col-6 reveal"><span class="eyebrow">Beyond interface work</span><h2>Systems work at CrowdStrike</h2></div>
-    <div class="col-6 reveal" style="--d:.1s"><p>As a software engineering intern on the Risk Platform team, I delivered the Go query gateway in front of Apache Pinot for CrowdStrike's cloud security data. One change cut P99 latency by 74%, and the gateway now serves production traffic across U.S. and EU regions.</p><p>The code is internal, so there is no link, but I am glad to walk through it in an interview.</p></div>
+  <div class="card__links"><a href="process.html#double-diamond">See how this fits my design process</a></div></div></article></div>
   </div>
 </section>
 
 </main>
 <footer>
   <div class="wrap">
-    <div><strong style="color:var(--text);font-weight:700;font-size:1.25rem">Jeron Perey</strong><br>UI/UX and software engineering · Cal Poly SLO, class of 2026</div>
-    <nav aria-label="Footer"><ul><li><a href="index.html">Home</a></li><li><a href="work.html">Work</a></li><li><a href="process.html">Process</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://github.com/jeronperey" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/jeronperey" target="_blank" rel="noopener">LinkedIn</a></li></ul></nav>
+    <div><strong style="color:var(--text);font-weight:700;font-size:1.25rem">Jeron Perey</strong><br>Software engineering · Cal Poly SLO, class of 2026</div>
+    <nav aria-label="Footer"><ul><li><a href="index.html">Home</a></li><li><a href="work.html">Work</a></li><li><a href="process.html">Design</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://github.com/jeronperey" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/jeronperey" target="_blank" rel="noopener">LinkedIn</a></li></ul></nav>
     <small>Built with plain HTML, CSS and a little JavaScript.</small>
   </div>
 </footer>
