@@ -1,5 +1,5 @@
 /* Jeron Perey portfolio — midnight indigo
-   Design system: 2 font families, 5 core colors, 8px spacing scale, one 12-col grid. */
+   Design system: 1 font family, 5 core colors, 8px spacing scale, one 12-col grid. */
 :root {
   color-scheme: dark;
   --bg: #0b0c10;
@@ -13,8 +13,7 @@
   --line: #292d3a;
   --radius: 14px;
   --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 48px; --s6: 72px; --s7: 112px;
-  --serif: "Instrument Serif", Georgia, "Times New Roman", serif;
-  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --sans: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --ease: cubic-bezier(.22, .8, .24, 1);
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -26,10 +25,10 @@ body {
 }
 body.is-leaving { opacity: 0; }
 img { max-width: 100%; display: block; }
-h1, h2, h3, h4 { font-family: var(--serif); font-weight: 400; line-height: 1.1; margin: 0 0 var(--s2); }
-h1 { font-size: clamp(3rem, 7vw, 5.5rem); }
-h2 { font-size: clamp(2.25rem, 4.2vw, 3.25rem); }
-h3 { font-size: 1.75rem; }
+h1, h2, h3, h4 { font-weight: 700; line-height: 1.15; letter-spacing: -.025em; margin: 0 0 var(--s2); }
+h1 { font-size: clamp(2.5rem, 5.4vw, 4.25rem); }
+h2 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); }
+h3 { font-size: 1.375rem; }
 p { margin: 0 0 var(--s2); max-width: 64ch; }
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: rgba(139,145,255,.5); transition: color .2s, text-decoration-color .2s; }
 a:hover { color: var(--accent-hi); text-decoration-color: currentColor; }
@@ -47,7 +46,7 @@ a:hover { color: var(--accent-hi); text-decoration-color: currentColor; }
 /* header + nav */
 .site-header { position: sticky; top: 6px; z-index: 50; background: rgba(11, 12, 16, .82); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 68px; }
-.brand { display: inline-flex; align-items: center; gap: 10px; font: 400 1.5rem var(--serif); color: var(--text); text-decoration: none; }
+.brand { display: inline-flex; align-items: center; gap: 10px; font: 700 1.2rem var(--sans); color: var(--text); text-decoration: none; }
 .brand:hover { color: var(--text); }
 .brand img { width: 28px; height: 28px; transition: transform .6s var(--ease); }
 .brand:hover img { transform: rotate(-8deg) scale(1.08); }
@@ -79,7 +78,7 @@ a:hover { color: var(--accent-hi); text-decoration-color: currentColor; }
 .hero { padding: var(--s7) 0 var(--s6); min-height: min(760px, 88vh); display: flex; align-items: center; }
 .hero .wrap { position: relative; display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--s5); align-items: center; }
 .hero h1 { margin-bottom: var(--s3); }
-.hero h1 em { color: var(--accent); }
+.hero h1 em { color: var(--accent); font-style: normal; }
 .stack { position: relative; height: 340px; width: 100%; max-width: 400px; margin-inline: auto; }
 .layer { position: absolute; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 24px 48px rgba(0,0,0,.5); padding: var(--s2); animation: rise 1s var(--ease) both, float 7s ease-in-out infinite; }
 .layer i { display: block; height: 10px; border-radius: 5px; background: var(--line); margin-bottom: 10px; }
@@ -106,7 +105,7 @@ section { padding: var(--s6) 0; }
 .score { display: grid; grid-template-columns: repeat(4, 1fr); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--surface); }
 .score > div { padding: var(--s3); border-right: 1px solid var(--line); }
 .score > div:last-child { border-right: 0; }
-.score strong { display: block; font: 400 clamp(2.5rem, 5vw, 3.75rem)/1 var(--serif); color: var(--accent); margin-bottom: var(--s1); }
+.score strong { display: block; font: 700 clamp(2rem, 4vw, 3rem)/1 var(--sans); color: var(--accent); margin-bottom: var(--s1); }
 .score span { font-size: .95rem; color: var(--muted); }
 
 /* cards */
@@ -139,10 +138,10 @@ section { padding: var(--s6) 0; }
 .timeline li { position: relative; padding: 0 0 var(--s4) var(--s4); }
 .timeline li::before { content: ""; position: absolute; left: -8px; top: 4px; width: 15px; height: 15px; border-radius: 50%; background: var(--accent); border: 3px solid var(--bg); }
 .timeline .when { font: 600 .8125rem var(--sans); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
-.timeline h3 { margin: 4px 0; font-size: 1.5rem; }
+.timeline h3 { margin: 4px 0; font-size: 1.2rem; }
 .timeline p { margin-bottom: 0; color: var(--muted); }
 .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s3); }
-.skills h3 { font-size: 1.5rem; }
+.skills h3 { font-size: 1.2rem; }
 .skills ul { margin: 0; padding-left: 1.1em; color: var(--muted); }
 .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s3); }
 
@@ -168,7 +167,7 @@ section { padding: var(--s6) 0; }
 .switch[aria-pressed="true"] .switch__track { background: var(--warn); }
 .switch[aria-pressed="true"] .switch__track::after { transform: translateX(22px); }
 .mock { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: var(--s3); max-width: 380px; width: 100%; justify-self: center; font-family: var(--sans); }
-.mock .m-title { font: 400 1.625rem var(--serif); margin: 0 0 var(--s2); }
+.mock .m-title { font: 700 1.25rem var(--sans); margin: 0 0 var(--s2); }
 .mock .m-group { margin-bottom: var(--s2); display: flex; flex-direction: column; gap: 6px; transition: all .5s var(--ease); }
 .mock label { font-size: .875rem; font-weight: 600; transition: all .5s var(--ease); }
 .mock input { font: inherit; padding: 10px 12px; border: 1px solid #565c70; border-radius: 8px; background: var(--bg); color: var(--text); transition: all .5s var(--ease); }
@@ -194,7 +193,7 @@ section { padding: var(--s6) 0; }
 .verdict.bad { color: var(--warn); }
 
 .fours { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--s2); }
-.fours .panel h3 { font-size: 1.5rem; margin-bottom: 6px; }
+.fours .panel h3 { font-size: 1.2rem; margin-bottom: 6px; }
 .fours .panel p { font-size: .95rem; color: var(--muted); margin: 0; }
 .mini-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s3); }
 
