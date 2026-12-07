@@ -66,6 +66,40 @@
   });
   window.addEventListener("pageshow", function () { document.body.classList.remove("is-leaving"); });
 
+  /* experience tabs and picture tiles */
+  var steps = Array.prototype.slice.call(document.querySelectorAll(".step"));
+  function openStep(step) {
+    steps.forEach(function (s) {
+      var on = s === step;
+      s.setAttribute("aria-selected", on);
+      s.tabIndex = on ? 0 : -1;
+      document.getElementById(s.getAttribute("aria-controls")).classList.toggle("is-active", on);
+    });
+  }
+  steps.forEach(function (s, i) {
+    s.tabIndex = i ? -1 : 0;
+    s.addEventListener("click", function () {
+      openStep(s);
+      var scene = document.getElementById(s.getAttribute("aria-controls"));
+      if (window.innerWidth <= 900) scene.scrollIntoView({ block: "nearest", behavior: reduce ? "auto" : "smooth" });
+    });
+    s.addEventListener("keydown", function (e) {
+      var d = e.key === "ArrowDown" || e.key === "ArrowRight" ? 1 : e.key === "ArrowUp" || e.key === "ArrowLeft" ? -1 : 0;
+      if (!d) return;
+      e.preventDefault();
+      var next = steps[(i + d + steps.length) % steps.length];
+      openStep(next); next.focus();
+    });
+  });
+  document.querySelectorAll(".tile").forEach(function (tile) {
+    tile.addEventListener("click", function () {
+      var scene = tile.closest(".scene"), note = scene.querySelector(".note");
+      scene.querySelectorAll(".tile").forEach(function (t) { t.setAttribute("aria-pressed", t === tile); });
+      note.textContent = tile.dataset.note;
+      note.classList.remove("swap"); void note.offsetWidth; note.classList.add("swap");
+    });
+  });
+
   /* project filter */
   var chips = document.querySelectorAll(".chip[data-filter]");
   var cards = document.querySelectorAll("[data-kind]");
