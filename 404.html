@@ -7,40 +7,31 @@
 <meta name="description" content="Page not found.">
 <meta property="og:title" content="Page not found | Jeron Perey">
 <meta property="og:description" content="Page not found.">
-<meta name="theme-color" content="#0b0c10">
+<meta name="theme-color" content="#2a1215">
 <link rel="icon" href="assets/jp-mark.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6">
-<script>document.documentElement.classList.add("js")</script>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
+<div class="grain" aria-hidden="true"></div>
+<div class="glow" aria-hidden="true"><i></i></div>
 <a class="skip" href="#main">Skip to main content</a>
-<div class="roll" aria-hidden="true"><div class="roll__fill"></div></div>
-<header class="site-header">
-  <div class="wrap">
-    <a class="brand" href="index.html" aria-label="Jeron Perey, go to home page"><img src="assets/jp-mark.svg" alt="">Jeron Perey</a>
-    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
-    <nav class="nav" id="site-nav" aria-label="Main"><ul><li><a href="index.html">Home</a></li><li><a href="work.html">Work</a></li><li><a href="process.html">Design</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></nav>
+<div class="layout">
+<aside class="rail">
+  <div class="halo" aria-hidden="true"></div>
+  <a class="brand" href="index.html" aria-label="Jeron Perey, home">Jeron<br>Perey</a>
+  <nav aria-label="Main"><ul><li><a href="index.html">about</a></li><li><a href="work.html">work</a></li><li><a href="projects.html">projects</a></li><li><a href="life.html">life</a></li></ul></nav>
+  <div class="rail-foot">
+    <p class="links"><a href="https://www.linkedin.com/in/jeronperey" target="_blank" rel="noopener">linkedin</a><a href="https://github.com/jeronperey" target="_blank" rel="noopener">github</a><a href="mailto:jeronperey@gmail.com">email</a></p>
+    <small>2026</small>
   </div>
-</header>
-<main id="main">
-<div class="band page-head"><div class="backdrop" aria-hidden="true"></div>
-  <div class="wrap" style="position:relative">
-    <span class="eyebrow">Page not found</span>
-    <h1 class="reveal">Page not found.</h1>
-    <p class="lede reveal" style="--d:.1s">The page you wanted is not here.</p>
-  </div>
-</div><section><div class="wrap"><a class="btn btn--dark" href="index.html">Back to the home page</a></div></section>
+</aside>
+<main id="main" class="wrap">
+<p class="rise" style="--i:1">That page is not here. <a href="index.html">Go home</a>.</p>
 </main>
-<footer>
-  <div class="wrap">
-    <div><strong style="color:var(--text);font-weight:700;font-size:1.25rem">Jeron Perey</strong><br>Software engineering · Cal Poly SLO, class of 2026</div>
-    <nav aria-label="Footer"><ul><li><a href="index.html">Home</a></li><li><a href="work.html">Work</a></li><li><a href="process.html">Design</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://github.com/jeronperey" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://www.linkedin.com/in/jeronperey" target="_blank" rel="noopener">LinkedIn</a></li></ul></nav>
-    <small>Built with plain HTML, CSS and a little JavaScript.</small>
-  </div>
-</footer>
-<script src="main.js?v=4"></script>
+</div>
+<script src="main.js?v=8"></script>
 </body>
 </html>
